@@ -22,3 +22,11 @@
 
 * 추가 함수 ) selectMenu(), selectDataNo(), readList()
 
+ ### 5/9
+***
+
+줌으로 화상 회의: CRUD Mini project 실제 구현 코드 역할 분담, 설계 등에 대해서 의논 & 실제 구현
+
+> 결과: 
+
+* 위키 페이지 [MD](https://github.com/Seohareyung/mini-project-Repository/wiki/MD) 에 결과물과 설명을 적어뒀습니다:) 
