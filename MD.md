@@ -3,7 +3,7 @@
 * 메뉴판 1번을 누르면 지금까지 저장된 학생들의 정보가 조회 가능하다.
 * 구현:
 *       void listStudent(Attendance *s, int count){
-* 	int i = 0;
+* 	 int i = 0;
 *     	printf("******************************\n");
 *     	printf("  학번 이름  출석  지각\n");
 *     	for (i = 0; i < count; i++)
