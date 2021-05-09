@@ -6,4 +6,4 @@
 * [협업 과정](https://github.com/Seohareyung/mini-project-Repository/wiki/협업)
 * [WHO WE ARE](https://github.com/Seohareyung/mini-project-Repository/wiki/WHO-WE-ARE)
 * [DESIGN](https://github.com/Seohareyung/mini-project-Repository/wiki/DESIGN)
-* [[MD]](https://github.com/Seohareyung/mini-project-Repository/wiki/MD)
+* [MD](https://github.com/Seohareyung/mini-project-Repository/wiki/MD)
