@@ -72,3 +72,42 @@
 > *         return 1;
 > * }
 * ![](https://postfiles.pstatic.net/MjAyMTA1MDlfMTAx/MDAxNjIwNTY2NDI3MDk1.aLieKnOjEe6-BkmOblPDhzPF-MSipcQ00bvEs9HaRMcg.MOl6F6VHydY0bYBjVxmXRW6_XR1HsVQ-NKaTEk5SPkcg.PNG.shr504/스크린샷_2021-05-09_오후_10.20.15.png?type=w966)
+
+# 6.readStudent
+## 구현: 저장된 학생의 이름, 학번, 지각과 출석 횟수를 조회 할 수 있다.
+* => 입력한 정보가 read되는 코드
+> * void readStudent(Attendance s){
+> *         printf("%d %s %5d(회) %d(회)\n", s.studentno, s.name, s.attendance, s.late);
+> * }
+*![](https://postfiles.pstatic.net/MjAyMTA1MDlfNTIg/MDAxNjIwNTY4NTUwOTU3.9ngPpM9QdLRogSZ98bjKfghYKS7UF-x3V8Draq8Y7x8g.eZgD9j8kPLcShLU9Ffey2kKgvr2lkOzsG6pYYr5zcy4g.PNG.shr504/스크린샷_2021-05-09_오후_10.55.29.png?type=w966)
+# 7.selectMenu()
+## 구현: 실행시킬 메뉴들을 선택할 수 있다.
+* => 실행시킬 메뉴들을 선택할 수 있게끔 메뉴들을 나열하고 원하는 정보를 스캔받는 코드 
+> * int selectMenu(){
+> *         int menu;
+> *         printf("\n\n");
+> *         printf("1. 학생 데이터 조회\n");
+> *         printf("2. 학생 정보 추가 \n");
+> *         printf("3. 학생 정보 수정\n");
+> *         printf("4. 출석 정보 업데이트\n");
+> *         printf("5. 학생 정보 삭제\n");
+> *         printf("6. 파일 저장\n");
+> *         printf("7. 학생명으로 검색\n");
+> *         printf("8. 학번으로 검색\n");
+> *         printf("9. 출석횟수로 검색\n");
+> *         printf("0. 종료\n");
+> *         printf("원하는 일을 선택해주세요: ");
+> *         scanf("%d", &menu);
+> *         return menu;
+> * }
+* ![](https://postfiles.pstatic.net/MjAyMTA1MDlfNjEg/MDAxNjIwNTY4OTIzOTcz.bP2YYlXX0z30ouD9h-UKgOmzd-1vQWSF-lw0MzNhXOYg.nJKqJrfK75uekLbqvbw98PbfIm8zAs3Dxu8r9X2tVwkg.PNG.shr504/스크린샷_2021-05-09_오후_11.01.45.png?type=w966)
+7.selectDataNo
+구현:저장된 학생 정보중 원하는 학생의 정보를 선택할 수 있다. 
+=> 저장된 학생 정보중 원하는 학생의 정보를 선택할 수 있게끔 학생의 정보에 카운트를 매겨서 원하는 학생의 번호를 스캔받게하는 코드
+> * int selectDataNo(Attendance *s, int count){
+> *         int no;
+> *         listStudent(s, count);
+> *         printf("\n번호는 (취소 :0)? ");
+> *         scanf("%d", &no);
+> *         return no;
+> * }
