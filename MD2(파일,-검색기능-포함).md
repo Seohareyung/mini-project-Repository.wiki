@@ -1,7 +1,7 @@
 # 1.파일 저장
 ## 구현: 저장 된 데이터를 저장하는 파일 
 * =메뉴판 6번을 누르면 지금까지 저장된 데이터가 파일로 저장된다. 
-* * > *     void saveData(Attendance *s, int count){
+* * > *     void saveStudent(Attendance *s, int count){
 * * > *     FILE *fp;
 * * > *     fp = fopen("attendance.txt","wt");
 * * > *     for(int i =0;i<count;i++){
@@ -16,7 +16,7 @@
 # 2.파일 load
 ## 구현: 저장 된 파일을 프린트 해주는 코드
 * =지금까지 저장된 파일의 내용을 조회해주고, 만약 파일이 비어있다면 비었다고 알려준다.
-* * > *     int loadData(Attendance *s){
+* * > *     int loadStudent(Attendance *s){
 * * > *     FILE *fp;
 * * > *     fp = fopen("attendance.txt","rt");
 * * > *     int i =0;
