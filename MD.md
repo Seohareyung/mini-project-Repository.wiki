@@ -101,7 +101,7 @@
 > *         return menu;
 > * }
 * ![](https://postfiles.pstatic.net/MjAyMTA1MDlfNjEg/MDAxNjIwNTY4OTIzOTcz.bP2YYlXX0z30ouD9h-UKgOmzd-1vQWSF-lw0MzNhXOYg.nJKqJrfK75uekLbqvbw98PbfIm8zAs3Dxu8r9X2tVwkg.PNG.shr504/스크린샷_2021-05-09_오후_11.01.45.png?type=w966)
-# 7.selectDataNo
+# 8.selectDataNo
 ## 구현:저장된 학생 정보중 원하는 학생의 정보를 선택할 수 있다. 
 * => 저장된 학생 정보중 원하는 학생의 정보를 선택할 수 있게끔 학생의 정보에 카운트를 매겨서 원하는 학생의 번호를 스캔받게하는 코드
 > * int selectDataNo(Attendance *s, int count){
