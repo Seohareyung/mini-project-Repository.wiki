@@ -111,3 +111,5 @@
 > *         scanf("%d", &no);
 > *         return no;
 > * }
+
+### 파일 저장 및 검색 기능 코드가 궁금하다면? -> [MD2](https://github.com/Seohareyung/mini-project-Repository/wiki/MD2(%ED%8C%8C%EC%9D%BC,-%EA%B2%80%EC%83%89%EA%B8%B0%EB%8A%A5-%ED%8F%AC%ED%95%A8))
