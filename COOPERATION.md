@@ -30,3 +30,15 @@
 > 결과: 
 
 * 위키 페이지 [MD](https://github.com/Seohareyung/mini-project-Repository/wiki/MD) 에 결과물과 설명을 적어뒀습니다:) 
+
+ ### 5/16
+***
+
+줌으로 화상 회의: 
+1. CRUD Mini project 파일 저장 기능, 파일 load 기능, 검색 기능 3가지(학번, 이름, 출석 횟수로 검색하기)구현 역할 담당을 정하기
+1. 위키 page만들어서 MD내용 정리하기
+
+
+> 결과: 
+
+* 위키 페이지 [MD2](https://github.com/Seohareyung/mini-project-Repository/wiki/MD2(%ED%8C%8C%EC%9D%BC,-%EA%B2%80%EC%83%89%EA%B8%B0%EB%8A%A5-%ED%8F%AC%ED%95%A8)) 에 결과물과 설명을 적어뒀습니다:)
